@@ -6,6 +6,7 @@
 
 - 用 VS2022 打开 `build/Backrooms.sln`，选择 `Release | x64`（或 `Debug | x64`），生成并运行 `Backrooms`。
 - 如果是新拉取仓库（没有 `build` 目录），先执行下面的 CMake 命令生成 `build/Backrooms.sln`。
+- 项目说明文档在仓库根目录：`项目说明文档.pdf`（阅读）/ `项目说明文档.docx`（编辑）。
 - 或使用命令行：
 
 ```powershell
@@ -43,6 +44,8 @@ dsh/
 ├─ CMakeLists.txt              # 工程构建脚本
 ├─ build/Backrooms.sln         # VS2022 解决方案（由 CMake 生成）
 ├─ bin/Release/Backrooms.exe   # 可执行文件
+├─ 项目说明文档.docx          # 项目说明文档 Word 版（仓库第一层）
+├─ 项目说明文档.pdf           # 项目说明文档 PDF 版（仓库第一层）
 ├─ src/
 │  ├─ main.cpp                 # 窗口、输入、主循环、第一人称移动与碰撞
 │  ├─ Scene.h / Scene.cpp      # 随机迷宫、程序化网格与贴图、灯光、小地图
@@ -64,9 +67,7 @@ dsh/
    ├─ screenshot_scene_slopes.png
    ├─ screenshot_scene_atmosphere.png
    ├─ tour/                         # 自动截图生成的 8 张 PNG
-   ├─ tour_contact_sheet.png        # 8 张截图的拼图预览
-   ├─ 项目说明文档.docx
-   └─ 项目说明文档.pdf
+   └─ tour_contact_sheet.png        # 8 张截图的拼图预览
 ```
 
 ## 4. 已实现的骨架功能
