@@ -9,7 +9,7 @@ from docx.oxml.ns import qn
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
-OUT = os.path.join(DOCS, "项目说明文档.docx")
+OUT = os.path.join(ROOT, "项目说明文档.docx")
 
 CN_FONT = "Microsoft YaHei"
 EN_FONT = "Times New Roman"
@@ -89,6 +89,12 @@ def main():
     p.paragraph_format.space_before = Pt(60)
     run = p.add_run("姓名：____________    学号：____________\n班级：____________    日期：2026 年 11 月 28 日")
     set_run_font(run, size=12)
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(18)
+    run = p.add_run("注意：下载后请填写姓名、学号、班级再提交。")
+    set_run_font(run, size=11, color=(0x7A, 0x5A, 0x20))
 
     doc.add_page_break()
 
