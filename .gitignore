@@ -1,0 +1,10 @@
+build/
+bin/
+.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.log
+docs/tour/*.ppm
